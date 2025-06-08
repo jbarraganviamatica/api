@@ -1,0 +1,1 @@
+export const URL_FIRMAR_RETENCION: string = 'documento/firmar-retencion';

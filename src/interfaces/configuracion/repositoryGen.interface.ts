@@ -1,0 +1,21 @@
+import { EntityManager, UpdateResult } from 'typeorm';
+
+export interface RepositoryGenInterface {
+
+    getAll(cnx: EntityManager, condiciones: string): Promise<any[]>;
+    
+    insert(cnx: EntityManager, objModelo: any): Promise<any>;
+
+    update(
+        cnx: EntityManager, 
+        cod: number | string, 
+        objModelo: any
+    ): Promise<UpdateResult>;
+
+    delete(
+        cnx: EntityManager,
+        cod: number | string, 
+        objModelo: any
+    ): Promise<any>;
+
+}

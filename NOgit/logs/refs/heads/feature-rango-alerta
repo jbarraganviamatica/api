@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 557dbd4b9c55307e01a63c11f026584dd529d266 jbarragan <jbarragan@viamatica.com> 1740404540 -0500	branch: Created from HEAD
+557dbd4b9c55307e01a63c11f026584dd529d266 5eb1788d8a9514dde6fd3ca26ba2ae1f890cf991 jbarragan <jbarragan@viamatica.com> 1740428887 -0500	merge development: Fast-forward
+5eb1788d8a9514dde6fd3ca26ba2ae1f890cf991 62c13f540b3f2dba13d74c724916f6ea8903e7db jbarragan <jbarragan@viamatica.com> 1740430138 -0500	commit: Agregar campo codigo para reportes en tabla ciudad
+62c13f540b3f2dba13d74c724916f6ea8903e7db ac12d40de1e8a35c951e1c254f46b40398291b9c jbarragan <jbarragan@viamatica.com> 1740433987 -0500	commit: Crud de tabla alerta rango

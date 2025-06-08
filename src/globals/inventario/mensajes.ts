@@ -1,0 +1,1 @@
+export const NO_HAY_STOCK = (msj: string, tbl: string) => `No hay stock de ${ msj } en ${ tbl }`;

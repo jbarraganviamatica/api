@@ -1,0 +1,1 @@
+export const FRACCION_IMPUESTO_RENTA_REGISTRADA : string = 'En este año ya se registraron las fracciones de Impuesto a la Renta.';

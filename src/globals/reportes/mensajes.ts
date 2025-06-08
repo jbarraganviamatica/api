@@ -1,0 +1,1 @@
+export const REPORTE_NO_GENERADO: string = 'Reporte no generado';

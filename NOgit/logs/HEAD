@@ -1,0 +1,56 @@
+0000000000000000000000000000000000000000 30ca71d49792bbcc4a512251a60820eb4b8d4717 jbarragan <jbarragan@viamatica.com> 1740167047 -0500	clone: from https://gitlab.viamatica.com/murano1/murano-v3/backend/financiero.git
+30ca71d49792bbcc4a512251a60820eb4b8d4717 4244b99dda75dc078259eb624bbb7a3e490affbe jbarragan <jbarragan@viamatica.com> 1740167399 -0500	checkout: moving from master to origin/development
+4244b99dda75dc078259eb624bbb7a3e490affbe 4244b99dda75dc078259eb624bbb7a3e490affbe jbarragan <jbarragan@viamatica.com> 1740167416 -0500	checkout: moving from 4244b99dda75dc078259eb624bbb7a3e490affbe to feature-ciudad
+4244b99dda75dc078259eb624bbb7a3e490affbe d05866504cfebcbbab1f1d303aa64bcb97d41de0 jbarragan <jbarragan@viamatica.com> 1740171688 -0500	pull origin development: Fast-forward
+d05866504cfebcbbab1f1d303aa64bcb97d41de0 d4f97113081bebdacb11b4c74528a7fe77fcdbf6 jbarragan <jbarragan@viamatica.com> 1740370482 -0500	commit: mantenimiento de ciudad
+d4f97113081bebdacb11b4c74528a7fe77fcdbf6 30ca71d49792bbcc4a512251a60820eb4b8d4717 jbarragan <jbarragan@viamatica.com> 1740370839 -0500	checkout: moving from feature-ciudad to master
+30ca71d49792bbcc4a512251a60820eb4b8d4717 d8ebc23d6f02644222119062558341d590b56aee jbarragan <jbarragan@viamatica.com> 1740370849 -0500	pull origin development: Fast-forward
+d8ebc23d6f02644222119062558341d590b56aee d4f97113081bebdacb11b4c74528a7fe77fcdbf6 jbarragan <jbarragan@viamatica.com> 1740370862 -0500	checkout: moving from master to feature-ciudad
+d4f97113081bebdacb11b4c74528a7fe77fcdbf6 d8ebc23d6f02644222119062558341d590b56aee jbarragan <jbarragan@viamatica.com> 1740370896 -0500	checkout: moving from feature-ciudad to master
+d8ebc23d6f02644222119062558341d590b56aee d8ebc23d6f02644222119062558341d590b56aee jbarragan <jbarragan@viamatica.com> 1740370905 -0500	checkout: moving from master to development
+d8ebc23d6f02644222119062558341d590b56aee d4f97113081bebdacb11b4c74528a7fe77fcdbf6 jbarragan <jbarragan@viamatica.com> 1740371077 -0500	checkout: moving from development to feature-ciudad
+d4f97113081bebdacb11b4c74528a7fe77fcdbf6 719d8a52e3dba9949942b5b1b3da4dbdae4e5189 jbarragan <jbarragan@viamatica.com> 1740371085 -0500	merge development: Merge made by the 'ort' strategy.
+719d8a52e3dba9949942b5b1b3da4dbdae4e5189 d8ebc23d6f02644222119062558341d590b56aee jbarragan <jbarragan@viamatica.com> 1740404502 -0500	checkout: moving from feature-ciudad to development
+d8ebc23d6f02644222119062558341d590b56aee 557dbd4b9c55307e01a63c11f026584dd529d266 jbarragan <jbarragan@viamatica.com> 1740404522 -0500	pull origin development: Fast-forward
+557dbd4b9c55307e01a63c11f026584dd529d266 557dbd4b9c55307e01a63c11f026584dd529d266 jbarragan <jbarragan@viamatica.com> 1740404540 -0500	checkout: moving from development to feature-rango-alerta
+557dbd4b9c55307e01a63c11f026584dd529d266 557dbd4b9c55307e01a63c11f026584dd529d266 jbarragan <jbarragan@viamatica.com> 1740428809 -0500	checkout: moving from feature-rango-alerta to development
+557dbd4b9c55307e01a63c11f026584dd529d266 5eb1788d8a9514dde6fd3ca26ba2ae1f890cf991 jbarragan <jbarragan@viamatica.com> 1740428862 -0500	pull origin development: Fast-forward
+5eb1788d8a9514dde6fd3ca26ba2ae1f890cf991 557dbd4b9c55307e01a63c11f026584dd529d266 jbarragan <jbarragan@viamatica.com> 1740428882 -0500	checkout: moving from development to feature-rango-alerta
+557dbd4b9c55307e01a63c11f026584dd529d266 5eb1788d8a9514dde6fd3ca26ba2ae1f890cf991 jbarragan <jbarragan@viamatica.com> 1740428887 -0500	merge development: Fast-forward
+5eb1788d8a9514dde6fd3ca26ba2ae1f890cf991 62c13f540b3f2dba13d74c724916f6ea8903e7db jbarragan <jbarragan@viamatica.com> 1740430138 -0500	commit: Agregar campo codigo para reportes en tabla ciudad
+62c13f540b3f2dba13d74c724916f6ea8903e7db ac12d40de1e8a35c951e1c254f46b40398291b9c jbarragan <jbarragan@viamatica.com> 1740433987 -0500	commit: Crud de tabla alerta rango
+ac12d40de1e8a35c951e1c254f46b40398291b9c 5eb1788d8a9514dde6fd3ca26ba2ae1f890cf991 jbarragan <jbarragan@viamatica.com> 1740513279 -0500	checkout: moving from feature-rango-alerta to development
+5eb1788d8a9514dde6fd3ca26ba2ae1f890cf991 5cca3796c7236e674b57e03f8e1c4011352623e9 jbarragan <jbarragan@viamatica.com> 1740513298 -0500	pull origin development: Fast-forward
+5cca3796c7236e674b57e03f8e1c4011352623e9 5cca3796c7236e674b57e03f8e1c4011352623e9 jbarragan <jbarragan@viamatica.com> 1740514234 -0500	checkout: moving from development to feature-fix-rutas
+5cca3796c7236e674b57e03f8e1c4011352623e9 5cca3796c7236e674b57e03f8e1c4011352623e9 jbarragan <jbarragan@viamatica.com> 1740515684 -0500	checkout: moving from feature-fix-rutas to development
+5cca3796c7236e674b57e03f8e1c4011352623e9 5cca3796c7236e674b57e03f8e1c4011352623e9 jbarragan <jbarragan@viamatica.com> 1740516606 -0500	checkout: moving from development to feature-fix-rutas
+5cca3796c7236e674b57e03f8e1c4011352623e9 a31c53052ac3d81524f08e31a2341391b9285f2b jbarragan <jbarragan@viamatica.com> 1740516785 -0500	commit: Corregir rutas de ciudad y rango
+a31c53052ac3d81524f08e31a2341391b9285f2b 5cca3796c7236e674b57e03f8e1c4011352623e9 jbarragan <jbarragan@viamatica.com> 1743062140 -0500	checkout: moving from feature-fix-rutas to development
+5cca3796c7236e674b57e03f8e1c4011352623e9 243629b93147509da2035f9e3e297f63657c776b jbarragan <jbarragan@viamatica.com> 1743062166 -0500	pull origin development: Fast-forward
+243629b93147509da2035f9e3e297f63657c776b 243629b93147509da2035f9e3e297f63657c776b jbarragan <jbarragan@viamatica.com> 1743062182 -0500	checkout: moving from development to feature-fix-listado-alertas
+243629b93147509da2035f9e3e297f63657c776b 2a787af5e838614c514bfec4318f5ec7b7168d0b jbarragan <jbarragan@viamatica.com> 1743062730 -0500	commit: Agregar tipo de alerta
+2a787af5e838614c514bfec4318f5ec7b7168d0b 243629b93147509da2035f9e3e297f63657c776b jbarragan <jbarragan@viamatica.com> 1743440854 -0500	checkout: moving from feature-fix-listado-alertas to development
+243629b93147509da2035f9e3e297f63657c776b 00527c3bf32798117a3bff52b4e2216ac684553c jbarragan <jbarragan@viamatica.com> 1743441022 -0500	pull origin development: Fast-forward
+00527c3bf32798117a3bff52b4e2216ac684553c 00527c3bf32798117a3bff52b4e2216ac684553c jbarragan <jbarragan@viamatica.com> 1743441047 -0500	checkout: moving from development to feature-add-archivo
+00527c3bf32798117a3bff52b4e2216ac684553c 00527c3bf32798117a3bff52b4e2216ac684553c jbarragan <jbarragan@viamatica.com> 1743685172 -0500	checkout: moving from feature-add-archivo to development
+00527c3bf32798117a3bff52b4e2216ac684553c 213d4ef47a98f7f732932d72348d845458102730 jbarragan <jbarragan@viamatica.com> 1743685178 -0500	pull origin development: Fast-forward
+213d4ef47a98f7f732932d72348d845458102730 00527c3bf32798117a3bff52b4e2216ac684553c jbarragan <jbarragan@viamatica.com> 1743685190 -0500	checkout: moving from development to feature-add-archivo
+00527c3bf32798117a3bff52b4e2216ac684553c 213d4ef47a98f7f732932d72348d845458102730 jbarragan <jbarragan@viamatica.com> 1743685195 -0500	merge development: Fast-forward
+213d4ef47a98f7f732932d72348d845458102730 d859e7f4cfffff0f5ab1bdb2c37458ad96d41c39 jbarragan <jbarragan@viamatica.com> 1743703432 -0500	commit: Agregar subida de archivo pdf cliente
+d859e7f4cfffff0f5ab1bdb2c37458ad96d41c39 213d4ef47a98f7f732932d72348d845458102730 jbarragan <jbarragan@viamatica.com> 1743703440 -0500	checkout: moving from feature-add-archivo to development
+213d4ef47a98f7f732932d72348d845458102730 d859e7f4cfffff0f5ab1bdb2c37458ad96d41c39 jbarragan <jbarragan@viamatica.com> 1743703517 -0500	checkout: moving from development to feature-add-archivo
+d859e7f4cfffff0f5ab1bdb2c37458ad96d41c39 5576ac68122a39f71291d0f0de59539c2f168910 jbarragan <jbarragan@viamatica.com> 1743711186 -0500	commit: Matriz de cliente
+5576ac68122a39f71291d0f0de59539c2f168910 213d4ef47a98f7f732932d72348d845458102730 jbarragan <jbarragan@viamatica.com> 1743711220 -0500	checkout: moving from feature-add-archivo to development
+213d4ef47a98f7f732932d72348d845458102730 8b6d6da80c5df121475799652174459676723a1a jbarragan <jbarragan@viamatica.com> 1743711231 -0500	pull origin development: Fast-forward
+8b6d6da80c5df121475799652174459676723a1a 5576ac68122a39f71291d0f0de59539c2f168910 jbarragan <jbarragan@viamatica.com> 1743711356 -0500	checkout: moving from development to feature-add-archivo
+5576ac68122a39f71291d0f0de59539c2f168910 9a4bac1b1c6bd001138031b3316b84f73998bc68 jbarragan <jbarragan@viamatica.com> 1743711362 -0500	merge development: Merge made by the 'ort' strategy.
+9a4bac1b1c6bd001138031b3316b84f73998bc68 8b6d6da80c5df121475799652174459676723a1a jbarragan <jbarragan@viamatica.com> 1743720226 -0500	checkout: moving from feature-add-archivo to development
+8b6d6da80c5df121475799652174459676723a1a 86cb29cc2aa439854c8b146f9e314afafad468fc jbarragan <jbarragan@viamatica.com> 1743720236 -0500	pull origin development: Fast-forward
+86cb29cc2aa439854c8b146f9e314afafad468fc 86cb29cc2aa439854c8b146f9e314afafad468fc jbarragan <jbarragan@viamatica.com> 1743720259 -0500	checkout: moving from development to feature-adjuntar-pdf-proveedor
+86cb29cc2aa439854c8b146f9e314afafad468fc e1fef264f3ee2c7aea57e976fad7f230eec5d7ae jbarragan <jbarragan@viamatica.com> 1743744640 -0500	commit: Matriz de proveedor
+e1fef264f3ee2c7aea57e976fad7f230eec5d7ae a35fac3c59c85f71ca3230c3cb083b183e4b3490 jbarragan <jbarragan@viamatica.com> 1743782292 -0500	commit: Adjuntar pdf de empleado al historico
+a35fac3c59c85f71ca3230c3cb083b183e4b3490 86cb29cc2aa439854c8b146f9e314afafad468fc jbarragan <jbarragan@viamatica.com> 1743786700 -0500	checkout: moving from feature-adjuntar-pdf-proveedor to development
+86cb29cc2aa439854c8b146f9e314afafad468fc b3d91dd41ffd27ee7b3c295413b303c2368ea3bc jbarragan <jbarragan@viamatica.com> 1743786724 -0500	pull origin development: Fast-forward
+b3d91dd41ffd27ee7b3c295413b303c2368ea3bc a35fac3c59c85f71ca3230c3cb083b183e4b3490 jbarragan <jbarragan@viamatica.com> 1743786756 -0500	checkout: moving from development to feature-adjuntar-pdf-proveedor
+a35fac3c59c85f71ca3230c3cb083b183e4b3490 fa815b159bebfd2c62eeab877d57038f827629b7 jbarragan <jbarragan@viamatica.com> 1743786827 -0500	commit: Adjuntar pdf al modificar proveedor
+fa815b159bebfd2c62eeab877d57038f827629b7 b3d91dd41ffd27ee7b3c295413b303c2368ea3bc jbarragan <jbarragan@viamatica.com> 1745873707 -0500	checkout: moving from feature-adjuntar-pdf-proveedor to development
