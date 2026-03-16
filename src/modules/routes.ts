@@ -77,6 +77,7 @@ import CxpAbonoCuotaRouter from './cuentas-por-pagar/abono-cuota/routes';
 import ConfReimpresionChequeRouter from './configuracion/reimpresion-cheque/routes';
 import CxpFondoChequeRouter from './cuentas-por-pagar/fondo-cheque/routes';
 import CxpAprobSolicPagosRouter from './cuentas-por-pagar/aprob-solic-pagos/routes';
+import CxpSolicPagosAccionistasRouter from './cuentas-por-pagar/solic-pagos-accionistas/routes';
 import CxpModificarRetencionRouter from './cuentas-por-pagar/modificar-retencion/routes';
 import ConfRetencionDividendosCabRouter from './configuracion/retencion-dividendos-cab/routes';
 import ConfRetencionDividendosDetRouter from './configuracion/retencion-dividendos-det/routes';
@@ -186,6 +187,7 @@ export const rutasOpciones = (server: ServidorExpress) => {
     server.app.use('/api/financiero/config-reimpresion-cheque', ConfReimpresionChequeRouter);
     server.app.use('/api/financiero/fondo-cheque', CxpFondoChequeRouter);
     server.app.use('/api/financiero/aprob-solic-pago', CxpAprobSolicPagosRouter);
+    server.app.use('/api/financiero/solic-pagos-accionistas', CxpSolicPagosAccionistasRouter);
     server.app.use('/api/financiero/modificar-retencion', CxpModificarRetencionRouter);
     server.app.use('/api/financiero/config-retencion-dividendos', ConfRetencionDividendosCabRouter);
     server.app.use('/api/financiero/config-retencion-dividendos-det', ConfRetencionDividendosDetRouter);

@@ -3,10 +3,10 @@ import cors from 'cors';
 import helmet from 'helmet';
 import { rutasOpciones } from './modules/routes';
 import express from 'express';
-import { 
-    Request, 
-    Response, 
-    NextFunction 
+import {
+    Request,
+    Response,
+    NextFunction
 } from 'express';
 import { ValidationError } from 'express-validation';
 import { CodigoHttpEnum } from './enum/codigosHttpEnum';
@@ -14,8 +14,12 @@ import { tokenMdw } from './middlewares/tokenMdw';
 import { conexionMdw } from './middlewares/conexionMdw';
 import { elasticsearch } from '@viamatica/mv3-lib-logs';
 import { GRABAR_LOG } from './globals/configuracion/environment';
+import swaggerUi from 'swagger-ui-express';
+import { swaggerSpec } from './swagger/swaggerConfig';
 
 const server = new ServidorExpress();
+
+server.app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 
 server.app.use("*", cors());
 server.app.use("*", helmet());
